@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on MERN Stack projects.<br><br>👯 I’m looking to collaborate on Open Source and Web Development projects.<br><br>🤝 I’m looking for help with Backend Development and System Design.<br><br>🌱 I’m currently learning React, Node.js, and Machine Learning.<br><br>💬 Ask me about C++, DSA, and MERN Stack.<br><br>⚡ Fun fact:  I love to connect with people and learn about their journey, it helps me to open up my mind for different perspectives on various domains
+🔭 I’m currently working on MERN Stack projects.<br><br>👯 I’m looking to collaborate on Open Source and Web Development projects.<br><br>🤝 I’m looking for help with Backend Development and System Design.<br><br>🌱 I’m currently exploring the realm of AI & machine learning .<br><br>💬 Ask me about C++, DSA, and MERN Stack.<br><br>⚡ Fun fact:  I love to connect with people and learn about their journey, it helps me to open up my mind for different perspectives on various domains
 
 
 # 💻 Tech Stack:
